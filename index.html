@@ -4,9 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PhD Zahady D Velásquez | Research & Publications</title>
-  <link rel="stylesheet" href="https://cloudflare.com" />
-  <script src="https://cloudflare.com"></script>
-
+ 
   <style>
     :root {
       --primary: #0066cc;
@@ -344,129 +342,78 @@
       <h2>National &amp; International Collaborations</h2>
       <p class="section-subtitle">Click on any marker on the map to explore our partner laboratories and active research networks.</p>
 
-      <!-- Mapa Interactivo -->
-      <div id="collab-map" style="height: 400px; width: 100%; border-radius: 10px; border: 2px solid var(--border); margin-bottom: 28px; z-index: 1;"></div>
-
-      <!-- Listado en dos columnas -->
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+            <!-- Mapa Interactivo Integrado (100% libre de bloqueos externos) -->
+      <div style="position: relative; width: 100%; max-width: 950px; margin: 0 auto 28px auto; background: #e8f1f8; border: 2px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
         
-        <!-- COLUMNA 1: ALEMANIA -->
-        <div style="background: #f8fafc; border: 1px solid #e5e7eb; border-top: 4px solid #004a99; border-radius: 10px; padding: 22px;">
-          <h3 style="margin: 0 0 14px 0; color: #004a99; font-size: 1.12rem;">National Collaborations (Germany)</h3>
-          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.93rem;">
-            
-            <li style="padding-bottom: 10px; border-bottom: 1px solid #e2e8f0;">
-              <strong>Dr. Alfredo Cabrera-Orefice</strong><br>
-              <span style="color: var(--muted);">Institute of Biochemistry, Justus Liebig University Giessen</span><br>
-              <a href="https://www.uni-giessen.de/en/faculties/f11/departments/biochemistry/research-1/ag-cabrera-eng" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">AG Cabrera Lab &rarr;</a>
-            </li>
+        <!-- Mapa Mundial Vectorial -->
+        <svg viewBox="0 0 1000 500" style="width: 100%; height: auto; display: block; background: #eef6fc;">
+          <!-- Continentes estilizados -->
+          <g fill="#cbd5e1" stroke="#ffffff" stroke-width="1.5">
+            <!-- América del Norte -->
+            <path d="M120,70 L260,60 L310,120 L270,185 L220,215 L235,250 L205,260 L185,220 L145,175 L105,120 Z"/>
+            <!-- Groenlandia -->
+            <path d="M330,35 L410,30 L395,85 L345,90 Z"/>
+            <!-- América del Sur -->
+            <path d="M245,265 L315,275 L355,335 L325,425 L285,465 L265,445 L260,365 L235,310 Z"/>
+            <!-- Europa -->
+            <path d="M455,80 L555,70 L580,130 L545,165 L475,168 L455,135 Z"/>
+            <!-- Reino Unido -->
+            <path d="M455,112 L470,110 L472,128 L455,128 Z"/>
+            <!-- África -->
+            <path d="M460,178 L555,178 L600,245 L565,375 L515,390 L495,305 L445,255 Z"/>
+            <!-- Asia -->
+            <path d="M565,75 L825,75 L875,145 L815,225 L725,245 L655,225 L595,180 Z"/>
+            <!-- Oceanía -->
+            <path d="M765,315 L865,315 L880,385 L790,395 L755,360 Z"/>
+          </g>
 
-            <!-- PLANTILLA PARA AGREGAR MÁS COLABORADORES EN ALEMANIA:
-            <li style="padding-bottom: 10px; border-bottom: 1px solid #e2e8f0;">
-              <strong>Dr. Nombre Apellido</strong><br>
-              <span style="color: var(--muted);">Instituto, Universidad, Ciudad</span><br>
-              <a href="https://enlace.de" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">Lab Website &rarr;</a>
-            </li>
-            -->
+          <!-- Líneas de conexión desde Giessen hacia los colaboradores -->
+          <g stroke="#0077b6" stroke-width="1.5" stroke-dasharray="4,4" opacity="0.7">
+            <line x1="505" y1="128" x2="465" y2="118" /> <!-- Cambridge -->
+            <line x1="505" y1="128" x2="462" y2="152" /> <!-- Portugal -->
+            <line x1="505" y1="128" x2="262" y2="278" /> <!-- Medellín -->
+            <line x1="505" y1="128" x2="275" y2="415" /> <!-- Temuco -->
+          </g>
 
-          </ul>
+          <!-- MARCADORES (Pines interactivos) -->
+          <!-- 1. Giessen (Alemania) -->
+          <a href="https://uni-giessen.de" target="_blank" rel="noopener">
+            <circle cx="505" cy="128" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+            <text x="515" y="126" font-size="11" font-weight="bold" fill="#0f172a">Giessen (JLU)</text>
+          </a>
+
+          <!-- 2. Cambridge (Reino Unido) -->
+          <a href="https://cam.ac.uk" target="_blank" rel="noopener">
+            <circle cx="465" cy="118" r="6" fill="#0066cc" stroke="#ffffff" stroke-width="2"/>
+            <text x="385" y="114" font-size="11" font-weight="bold" fill="#0f172a">Cambridge</text>
+          </a>
+
+          <!-- 3. Oeiras / Lisboa (Portugal) -->
+          <a href="https://gimm.pt" target="_blank" rel="noopener">
+            <circle cx="462" cy="152" r="6" fill="#0066cc" stroke="#ffffff" stroke-width="2"/>
+            <text x="398" y="160" font-size="11" font-weight="bold" fill="#0f172a">Lisbon (GIMM)</text>
+          </a>
+
+          <!-- 4. Medellín (Colombia) -->
+          <a href="https://udea.edu.co" target="_blank" rel="noopener">
+            <circle cx="262" cy="278" r="6" fill="#0066cc" stroke="#ffffff" stroke-width="2"/>
+            <text x="180" y="280" font-size="11" font-weight="bold" fill="#0f172a">Medellín (UdeA)</text>
+          </a>
+
+          <!-- 5. Temuco (Chile) -->
+          <a href="https://anid.cl" target="_blank" rel="noopener">
+            <circle cx="275" cy="415" r="6" fill="#0066cc" stroke="#ffffff" stroke-width="2"/>
+            <text x="190" y="420" font-size="11" font-weight="bold" fill="#0f172a">Temuco (UFRO)</text>
+          </a>
+        </svg>
+
+        <!-- Leyenda inferior -->
+        <div style="background: #ffffff; padding: 10px 18px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px; justify-content: center;">
+          <span><strong style="color: #dc2626;">&#9679;</strong> Home Institution &amp; National Collaborators (Germany)</span>
+          <span><strong style="color: #0066cc;">&#9679;</strong> International Partner Labs (Click any city to visit lab page)</span>
         </div>
-
-        <!-- COLUMNA 2: INTERNACIONAL -->
-        <div style="background: #f8fafc; border: 1px solid #e5e7eb; border-top: 4px solid #0077b6; border-radius: 10px; padding: 22px;">
-          <h3 style="margin: 0 0 14px 0; color: #004a99; font-size: 1.12rem;">International Collaborations</h3>
-          <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; font-size: 0.93rem;">
-            
-            <li style="padding-bottom: 10px; border-bottom: 1px solid #e2e8f0;">
-              <strong>Dr. Maria Duque-Correa</strong><br>
-              <span style="color: var(--muted);">Cambridge Stem Cell Institute, University of Cambridge (UK)</span><br>
-              <a href="https://www.stemcells.cam.ac.uk/people/maria-duque-correa" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">Duque-Correa Group &rarr;</a>
-            </li>
-
-            <li style="padding-bottom: 10px; border-bottom: 1px solid #e2e8f0;">
-              <strong>Dr. Moritz Treeck</strong><br>
-              <span style="color: var(--muted);">Gulbenkian Institute for Molecular Medicine (GIMM), Portugal</span><br>
-              <a href="https://gimm.pt/lab/moritz-treeck-lab/" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">Treeck Lab &rarr;</a>
-            </li>
-
-            <li style="padding-bottom: 10px; border-bottom: 1px solid #e2e8f0;">
-              <strong>Dr. Sara López-Osorio</strong><br>
-              <span style="color: var(--muted);">CIBAV Group, Universidad de Antioquia, Medellín (Colombia)</span><br>
-              <a href="https://www.udea.edu.co/wps/portal/udea/web/generales/interna/investigacion/Grupos+de+investigaci%21c3%21b3n/Ciencias+Agr%21c3%21adcolas/Cibav/asContenidos/asDestacados/Integrantes" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">CIBAV Research Group &rarr;</a>
-            </li>
-
-            <li>
-              <strong>Dr. Mabel Schulz &amp; Dr. Raúl Sánchez</strong><br>
-              <span style="color: var(--muted);">Universidad de La Frontera (UFRO), Temuco (Chile)</span><br>
-              <a href="https://investigadores.anid.cl/es/public_search/researcher?id=38061" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">Dr. Schulz Profile &rarr;</a> &bull; 
-              <a href="https://www.researchgate.net/profile/Raul-Sanchez-34" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">Dr. Sánchez Profile &rarr;</a>
-            </li>
-
-            <!-- PLANTILLA PARA AGREGAR MÁS COLABORADORES INTERNACIONALES:
-            <li style="padding-top: 10px; border-top: 1px solid #e2e8f0;">
-              <strong>Dr. Nombre Apellido</strong><br>
-              <span style="color: var(--muted);">Universidad, Ciudad (País)</span><br>
-              <a href="https://enlace.org" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 600; text-decoration: none;">Lab Website &rarr;</a>
-            </li>
-            -->
-
-          </ul>
-        </div>
-
       </div>
-    </section>
 
-    <script>
-      const map = L.map('collab-map').setView([18, -28], 2);
-
-      L.tileLayer('https://{s}://{z}/{x}/{y}{r}.png', {
-        attribution: '&copy; OpenStreetMap &copy; CARTO',
-        maxZoom: 18
-      }).addTo(map);
-
-      const collaborators = [
-        {
-          name: "Velásquez Lab & AG Cabrera-Orefice",
-          institution: "Justus Liebig University Giessen, Germany",
-          coords: [50.5841, 8.6784],
-          url: "https://www.uni-giessen.de/en/faculties/f11/departments/biochemistry/research-1/ag-cabrera-eng",
-          label: "Visit AG Cabrera Lab"
-        },
-        {
-          name: "Dr. Maria Duque-Correa",
-          institution: "Cambridge Stem Cell Institute, University of Cambridge, UK",
-          coords: [52.1753, 0.1362],
-          url: "https://www.stemcells.cam.ac.uk/people/maria-duque-correa",
-          label: "Visit Duque-Correa Group"
-        },
-        {
-          name: "Dr. Moritz Treeck",
-          institution: "Gulbenkian Institute for Molecular Medicine (GIMM), Portugal",
-          coords: [38.6916, -9.3175],
-          url: "https://gimm.pt/lab/moritz-treeck-lab/",
-          label: "Visit Treeck Lab"
-        },
-        {
-          name: "Dr. Sara López-Osorio",
-          institution: "CIBAV, Universidad de Antioquia, Medellín, Colombia",
-          coords: [6.2674, -75.5686],
-          url: "https://www.udea.edu.co/wps/portal/udea/web/generales/interna/investigacion/Grupos+de+investigaci%21c3%21b3n/Ciencias+Agr%21c3%21adcolas/Cibav/asContenidos/asDestacados/Integrantes",
-          label: "Visit CIBAV Group"
-        },
-        {
-          name: "Dr. Mabel Schulz & Dr. Raúl Sánchez",
-          institution: "Universidad de La Frontera (UFRO), Temuco, Chile",
-          coords: [-38.7469, -72.6169],
-          url: "https://investigadores.anid.cl/es/public_search/researcher?id=38061",
-          label: "View Research Profile"
-        }
-      ];
-
-      collaborators.forEach(function(collab) {
-        L.marker(collab.coords).addTo(map)
-          .bindPopup('<strong>' + collab.name + '</strong><br>' + collab.institution + '<br><a href="' + collab.url + '" target="_blank" rel="noopener" style="font-weight:600; color:#0066cc;">' + collab.label + ' &rarr;</a>');
-      });
-    </script>
 
     <!-- Team Members -->
     <section id="team">
